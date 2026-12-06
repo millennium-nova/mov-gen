@@ -1,3 +1,3 @@
 # mov-gen
 
-A playground for experimenting with video generation models.
+動画生成モデルで遊ぶためのリポジトリ。
