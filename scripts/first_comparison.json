@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_platform_live_action",
+    "description_ja": "実写：夕暮れの駅で女性が振り向いて微笑む",
+    "seed": 42,
+    "prompt": "Live-action cinematic footage. An adult woman with short black hair stands on a quiet train platform at sunset. She turns toward the camera and smiles, her hair gently blowing in the wind. Medium shot, fixed camera. Natural skin texture, realistic lighting."
+  },
+  {
+    "name": "02_platform_anime",
+    "description_ja": "アニメ：夕暮れの駅で女性が振り向いて微笑む",
+    "seed": 42,
+    "prompt": "2D Japanese anime. An adult woman with short black hair stands on a quiet train platform at sunset. She turns toward the camera and smiles, her hair gently blowing in the wind. Medium shot, fixed camera. Clean line art, cel shading, hand-painted background."
+  },
+  {
+    "name": "03_cat_live_action",
+    "description_ja": "実写：猫が机から椅子へ飛び移る",
+    "seed": 123,
+    "prompt": "Live-action footage. An orange tabby cat crouches on a wooden desk, jumps onto a nearby chair, and lands on the seat. A sunlit room, side view, fixed camera. Realistic fur and natural daylight."
+  },
+  {
+    "name": "04_cat_anime",
+    "description_ja": "アニメ：猫が机から椅子へ飛び移る",
+    "seed": 123,
+    "prompt": "2D Japanese anime. An orange tabby cat crouches on a wooden desk, jumps onto a nearby chair, and lands on the seat. A sunlit room, side view, fixed camera. Clean line art, cel shading, hand-painted background."
+  },
+  {
+    "name": "05_street_live_action",
+    "description_ja": "実写：雨上がりの商店街を傘を持った男性が歩く",
+    "seed": 456,
+    "prompt": "Live-action cinematic footage. An adult man carrying a closed umbrella walks down a quiet Japanese shopping street after rain. His reflection moves across puddles. Wide shot, the camera slowly tracks sideways. Realistic lighting and wet surfaces."
+  },
+  {
+    "name": "06_street_anime",
+    "description_ja": "アニメ：雨上がりの商店街を傘を持った男性が歩く",
+    "seed": 456,
+    "prompt": "2D Japanese anime. An adult man carrying a closed umbrella walks down a quiet Japanese shopping street after rain. His reflection moves across puddles. Wide shot, the camera slowly tracks sideways. Clean line art, cel shading, hand-painted background."
+  }
+]
